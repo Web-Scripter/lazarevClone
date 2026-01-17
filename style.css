@@ -1,0 +1,176 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #fff;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+}
+nav{
+    position: fixed;
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+    height: 12vh;
+    padding: 2vw 10.4vw;
+    justify-content: space-between;
+    z-index: 10;
+}
+.nav-part2{
+    display: flex;
+    gap: 2vw;
+    align-items: flex-start;
+    padding: 1vh 0;
+    position: relative;
+    z-index: 10;
+}
+.nav-part2 h4{
+    font-size: 1vw;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: 2.6vw;
+    cursor: pointer;
+}
+.nav-part2 h5{
+    margin-bottom: 1vw;
+    display: none;
+    overflow: hidden;
+   
+}
+.nav-part2 h5 span{
+    font-size: 0.9vw;
+    cursor: pointer;
+    font-weight: 400;
+    transform: translateY(25px);
+    display: inline-block;
+}
+#nav-bottom{
+    width: 79%;
+    height: 0vh;
+    z-index: 9;
+    position: absolute;
+    background-color:#111;
+    top: 100%;
+    border-bottom: 1px solid #dadada;
+}
+
+
+nav button{
+    background-color: #0BA34E;
+    display: flex;
+    align-items: center;
+    padding:14px 20px;
+    border-radius: 50px;
+    border: none;
+    font-size: 1vw;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+nav button svg{
+    height: 1vw;
+    margin-left: 1.6vw;
+    cursor: pointer;
+}
+
+#page1{
+    height: 100vh;
+    width: 100%;
+    background-color: #111;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+#page1 h1{
+    font-size: 8.5vw;
+    text-transform: uppercase;
+    font-weight: 900;
+    line-height: 8.5vw;
+}
+#page1 h1 svg{
+    height: 5vw;
+    width: 5vw;
+    border-radius: 50%;
+    background-color: #0BA34E;
+}
+#page1 p{
+    text-align: center;
+    font-weight: 400;
+    margin-top: 3vh;
+}
+#page1-something{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    margin-top: 1vw;
+}
+#page1-something h4{
+    font-weight: 400;
+    font-size: 1vw;
+    text-transform: lowercase;
+    padding: 5px 10px;
+    border: 1px solid #a5a5a5;
+    border-radius: 50px;
+}
+#page1-something h4:nth-last-child(2){
+    border: none;
+    padding: 0;
+}
+
+#moving-div{
+    /* background-color: red; */
+    margin-top: 10vh;
+    position: absolute;
+    bottom: 3%;
+    padding: 1.2vw;
+    overflow: hidden;
+    width: 44%;
+    white-space: nowrap;
+}
+#moving-div .move{
+    display: inline-block;
+    animation: move 9s linear  infinite ;
+}
+#moving-div .move img{
+    height: 1vw;
+    margin: 0 1.2vw;
+}
+#blur-left{
+    height: 100%;
+    width: 20%;
+    position: absolute;
+    background: linear-gradient(to right,#111,transparent);
+    top: 0;
+    left: 0;
+    z-index: 2;
+}
+#blur-right{
+    height: 100%;
+    width: 20%;
+    position: absolute;
+    background: linear-gradient(to right,transparent,#111);
+    top: 0;
+    right: 0;
+    z-index: 2;
+}
+@keyframes move {
+    0%{
+        transform: translateX(0);
+    }
+    100%{
+        transform: translateX(-100%);
+    }
+}
+
+#page2{
+    height: 100vh;
+    width: 100vw;
+    background-color: #111;
+}
